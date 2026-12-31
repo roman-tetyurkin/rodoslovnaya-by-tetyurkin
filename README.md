@@ -30,7 +30,7 @@ npx skills add roman-tetyurkin/rodoslovnaya-by-tetyurkin
 
 Или скопируйте папку `skills/rodoslovnaya-by-tetyurkin` в папку навыков: `~/.claude/skills` для Claude Code, `~/.agents/skills` для Codex, Cursor и Gemini CLI.
 
-**Обычный чат без навыков.** Приложите `SKILL.md` и из папки `references` файлы `interview.md`, `method.md`, `privacy.md` и попросите работать по ним.
+**Обычный чат без навыков.** Приложите `SKILL.md` и из папки `references` файлы `interview.md`, `method.md`, `sources.md`, `mistakes.md`, `budget.md`, `privacy.md`, а из `assets` — `records.md`, и попросите работать по ним.
 
 Прежде чем ставить любой навык, этот тоже, прочитайте его. Это указания, которые исполнит ваш агент. Настоящая версия лежит только здесь: `github.com/roman-tetyurkin/rodoslovnaya-by-tetyurkin`. Контрольная сумма архива указана в выпуске.
 
@@ -57,7 +57,7 @@ npx skills add roman-tetyurkin/rodoslovnaya-by-tetyurkin
 
 ## Чего здесь нет
 
-- Полного каталога архивов, проверенного нами. Мы открывали 75 сайтов. Ещё 590 адресов взяты из [ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research), самого широкого открытого справочника по 15 республикам. Спасибо авторам. Подробности и обновления смотрите у них.
+- Полного каталога архивов, проверенного нами. Мы открывали 75 сайтов. Ещё 589 адресов взяты из [ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research), самого широкого открытого справочника по 15 республикам. Спасибо авторам. Подробности и обновления смотрите у них.
 - Проверенного порядка для Сибири, Кавказа, Прибалтики, Средней Азии, еврейских и мусульманских линий.
 - Обхода проверок «не робот», платного доступа и правил архивов. И не будет.
 
